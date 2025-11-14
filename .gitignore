@@ -1,0 +1,142 @@
+# ========================================
+# FLUTTER PROJECT - STRICT .gitignore
+# Solo incluir código fuente y configuración
+# ========================================
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code (descomentar si no quieres versionarlo)
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# ========================================
+# PLATAFORMAS NATIVAS (NO VERSIONARLAS)
+# ========================================
+
+# Android (completo - se regenera con flutter create)
+android/
+!android/app/src/main/AndroidManifest.xml
+!android/app/build.gradle
+!android/build.gradle
+
+# iOS (completo - se regenera con flutter create)
+ios/
+!ios/Runner/Info.plist
+
+# Linux (completo)
+linux/
+
+# macOS (completo)
+macos/
+
+# Windows (completo)
+windows/
+
+# Web (completo)
+web/
+
+# ========================================
+# ARCHIVOS GENERADOS AUTOMÁTICAMENTE
+# ========================================
+
+# Metadata de Flutter (generado automáticamente)
+.metadata
+
+# Lock file (generado por pub get)
+pubspec.lock
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# ========================================
+# FIREBASE Y CONFIGURACIÓN SENSIBLE
+# ========================================
+
+# Firebase (contiene credenciales)
+firebase_options.dart
+google-services.json
+GoogleService-Info.plist
+.firebaserc
+firebase.json
+.firebase/
+
+# ========================================
+# BASE DE DATOS LOCAL
+# ========================================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# ========================================
+# SECRETOS Y VARIABLES DE ENTORNO
+# ========================================
+
+.env
+.env.local
+.env.*.local
+secrets.dart
+api_keys.dart
+
+# ========================================
+# ARCHIVOS DE SISTEMA Y TEMPORALES
+# ========================================
+
+# Thumbnails
+._*
+Thumbs.db
+
+# Backup files
+*~
+*.backup
+*.bak
+*.tmp
+*.temp
+
+# ========================================
+# ARCHIVOS QUE SÍ DEBEN VERSIONARSE:
+# - lib/ (código fuente)
+# - test/ (pruebas unitarias)
+# - pubspec.yaml (dependencias)
+# - analysis_options.yaml (reglas de lint)
+# - README.md (documentación)
+# - Otros .md (documentación adicional)
+# - .gitignore (este archivo)
+# ========================================
