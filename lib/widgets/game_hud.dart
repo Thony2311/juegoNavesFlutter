@@ -24,7 +24,7 @@ class GameHUD extends StatelessWidget {
     return Positioned(
       top: 40,
       left: 20,
-      right: 20,
+      right: 80, // Espacio para el botón de pausa
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [

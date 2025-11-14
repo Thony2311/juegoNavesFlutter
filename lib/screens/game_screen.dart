@@ -178,11 +178,16 @@ class _GameScreenState extends State<GameScreen> {
               },
               style: ElevatedButton.styleFrom(
                 backgroundColor: AppConstants.primaryColor,
+                foregroundColor: Colors.white, // Color del texto
                 minimumSize: const Size(double.infinity, 50),
               ),
               child: const Text(
                 'CONTINUAR',
-                style: TextStyle(fontSize: 18),
+                style: TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.white, // Asegura que el texto sea blanco
+                ),
               ),
             ),
             const SizedBox(height: 10),
@@ -194,11 +199,16 @@ class _GameScreenState extends State<GameScreen> {
               },
               style: ElevatedButton.styleFrom(
                 backgroundColor: AppConstants.secondaryColor,
+                foregroundColor: Colors.white, // Color del texto
                 minimumSize: const Size(double.infinity, 50),
               ),
               child: const Text(
                 'SALIR',
-                style: TextStyle(fontSize: 18),
+                style: TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.white, // Asegura que el texto sea blanco
+                ),
               ),
             ),
           ],
